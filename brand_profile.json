@@ -1,0 +1,31 @@
+{
+  "url": "https://nike.com",
+  "brand_name": "Nike",
+  "description": "Nike - Official Online Store for Athletic Shoes, Clothing & Sports Gear. Shop the latest Nike products and enjoy free shipping.",
+  "tone": "technical",
+  "top_keywords": [
+    "shop",
+    "featured",
+    "clothing",
+    "accessories",
+    "shoes",
+    "running",
+    "sport",
+    "training",
+    "equipment",
+    "arrivals"
+  ],
+  "headings": [
+    "Nike Official Online Store India",
+    "Featured",
+    "Shop by Sport"
+  ],
+  "colors_found": [
+    "#111111",
+    "#001325",
+    "#73859f",
+    "#006dff",
+    "#111314"
+  ],
+  "social_links": {}
+}
